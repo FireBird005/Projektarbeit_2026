@@ -1,0 +1,76 @@
+# Visual Studio / VS Cache (löscht Pfad-Probleme!)
+*.vs/
+*.vsconfig
+*.vscode/
+
+# JetBrains IDEs (IntelliJ, Rider)
+*.idea/
+*.iml
+
+# Build-Ordner (bin, obj, packages)
+**/bin/
+**/obj/
+**/packages/
+**/artifacts/
+
+# User-spezifisch (Einstellungen, Debug)
+**.user
+**.suo
+**.userosscache
+**.userprefs
+**[Dd]ebug/
+**[Rr]elease/
+
+# Windows Forms / WinForms Temp
+**.[Cc]ache
+**.pdb
+**.log
+**.tmp
+**.temp
+
+# Lösungsspezifisch
+*.sln.DotSettings.user
+
+# OS Temp
+*Thumbs.db
+*ehthumbs.db
+*Desktop.ini
+
+# Lokale DB (falls vorhanden)
+App_Data/*.mdf
+App_Data/*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# NuGet / Paketmanager
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+packages.config
+
+# Node / npm / yarn (falls relevant)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sonstiges Cache / temporäre Dateien
+*.cache
+*.bak
+*.backup
+*.swp
+
+# Visual Studio Code settings / workspace (optional)
+.vscode/
+
+# Ignore Rider/IDE caches
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/shelf
+.idea/**/dictionaries
+
+# Keep a short note
+# Dieses .gitignore konzentriert sich darauf, Build-Artefakte, IDE- und OS-Caches
+# sowie lokale Datenbanken zu ignorieren, damit keine Cache-Dateien oder
+# entwicklerspezifischen Einstellungen in das Repository gelangen.

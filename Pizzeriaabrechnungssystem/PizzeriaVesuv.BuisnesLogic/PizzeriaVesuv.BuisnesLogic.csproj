@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PizzeriaVesuv.DataAcces\PizzeriaVesuv.DataAcces.csproj" />
+    <ProjectReference Include="..\PizzeriaVesuv.Entities\PizzeriaVesuv.Entities.csproj" />
+    <ProjectReference Include="..\PizzeriaVesuv.Models\PizzeriaVesuv.Models.csproj" />
+  </ItemGroup>
+
+</Project>
